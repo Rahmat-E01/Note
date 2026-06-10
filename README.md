@@ -1,4 +1,4 @@
-#  Note-Taking App (Flutter - BAB 4)
+#  Note-Taking App
 
 Aplikasi **Note-Taking sederhana berbasis Flutter** yang menyimpan data menggunakan **file system (dart:io)**.
 Project ini merupakan implementasi dari **Data Persistence III - Read & Write Files**.
